@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700&display=swap');
+
+body{
+background-color:hsl(0, 0%, 92%);
+position: relative;
+width: max-content;
+margin:100px auto;
+}
+.thebiggbox{
+    display: flex;
+    width: 900px;
+    height: 480px;
+    border-top-left-radius: 20px;
+}
+.orengebox{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: hsl(31, 77%, 52%);
+    padding: 5px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.bleubox2{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: hsl(184, 100%, 22%);
+    padding: 5px;
+   
+}
+.greenbox3{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background-color: hsl(179, 100%, 13%);
+    padding: 5px;
+    border-top-right-radius: 5px;  
+    border-bottom-right-radius: 5px;
+}
+/* .circle{ 
+    background-color: hsla(0, 0%, 100%, 0.75);
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+}*/
+
+.icon1{
+    display: block;
+    width: 25%;  
+    margin-top: 15%;
+    margin-bottom: 40px;
+    padding-left:12% ;
+}
+.title1{
+    font-size: 40px;
+    color: aliceblue;
+    /* margin: 10%; */
+    padding-top: 20PX;
+    padding-left: 15%;
+    width: 40px;
+    margin-bottom: 5px;
+    font-family: "Big Shoulders Display";
+    font-weight: 700;
+   
+}
+.discription1 {
+  color: hsl(0, 0%, 95%);
+  font-size: 15px;
+  font-variant: Thin;
+  font-family: "Lexend Deca";
+  line-height: 1.7em;
+  padding-left: 15%;
+  padding-right: 15%;
+  
+  }
+/* .learnmore1{ 
+    display: ;
+    font-size:x-small ;
+    margin-left: 20px;
+    margin-top: 30px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 5px;
+    background-color: hsl(0, 0%, 95%);
+    padding: 
+;
+}*/
+.learnmore1{
+  padding: 11px 25px;
+  border: 2px solid white;
+  border-radius: 30px;
+  color: white;
+  width: fit-content;
+  font-size: 15px;
+  margin-top: 65px;
+  margin-left: 15%;
+  font-family: "Lexend Deca";
+   }
+.learnmore2{
+  padding: 11px 25px;
+  border: 2px solid white;
+  border-radius: 30px;
+  color: white;
+  width: fit-content;
+  font-size: 15px;
+  margin-top: 65px;
+  margin-left: 20px;
+  font-family: "Lexend Deca";
+   }
+.learnmore3{
+  padding: 11px 25px;
+  border: 2px solid white;
+  border-radius: 30px;
+  color: white;
+  width: fit-content;
+  font-size: 15px;
+  margin-top: 65px;
+  margin-left: 20px;
+   font-family: "Lexend Deca";
+   }
+:hover.learnmore1{
+cursor: pointer;
+background-color: hsl(0, 0%, 95%);
+color: hsl(31, 77%, 52%);
+}
+:hover.learnmore2{
+cursor: pointer;
+background-color: hsl(0, 0%, 95%);
+color: hsl(184, 100%, 22%);
+}
+:hover.learnmore3{
+cursor: pointer;
+background-color: hsl(0, 0%, 95%);
+color: hsl(179, 100%, 13%);
+}
+.attribution{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+@media (max-width: 900px) {
+  .thebiggbox {
+    flex-direction: column;
+    width: 65%;
+    height: auto;
+    margin-left: 11%;
+    align-items: center;
+  }
+
+  .orengebox,
+  .bleubox2,
+  .greenbox3 {
+    width: 100%;
+    height: auto;
+    border-radius: 0; /* reset first */
+  }
+
+  /* Top box = rounded top corners */
+  .orengebox {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  /* Middle box = no radius */
+  .bleubox2 {
+    border-radius: 0;
+  }
+
+  /* Bottom box = rounded bottom corners */
+  .greenbox3 {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+
+  /* Fix icon & text spacing on mobile */
+  .icon1 {
+    margin-top: 10%;
+    padding-left: 10%;
+    width: 20%;
+  }
+
+  .title1 {
+    padding-left: 10%;
+    padding-top: 10%;
+  }
+
+  .discription1 {
+    padding-left: 10%;
+    padding-right: 10%;
+  }
+
+  .learnmore1,
+  .learnmore2,
+  .learnmore3 {
+    margin-left: 10%;
+    margin-bottom: 10%;
+  }
+}
